@@ -60,7 +60,15 @@ struct ProductsCard<Item: ProductDisplayable>: View {
                     }
                 }
 
-                Button { isLiked.toggle() } label: {
+                Button {
+                    
+                    isLiked.toggle()
+                    
+                    Task{
+                        
+                    }
+                
+                } label: {
                     Image(isLiked ? "heart 2" : "heart")
                         .renderingMode(.template)
                         .resizable()
@@ -90,6 +98,6 @@ struct ProductsCard<Item: ProductDisplayable>: View {
 
 
 #Preview {
-    ProductsCard(product:  Product(id: "preview-1", name: "ASOS DESIGN extreme oversized\n hoodie with back print in navy", category: "Hoodies", image: "HarringtonJacket", gender: "male", description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.", price: 100.00,status: "newIn"), isLoading: true)
+    ProductsCard(product:  Product(id: "preview-1", name: "ASOS DESIGN extreme oversized\n hoodie with back print in navy", category: "Hoodies", image: "HarringtonJacket", gender: "male", description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.", price: 100.00,status: "newIn",isLiked: false,), isLoading: true)
 }
 

@@ -36,7 +36,7 @@ final class CartStore: ObservableObject {
         }
         
         do {
-            let savedCart = try await NetworkManager.shared.addToCart(
+            _ = try await NetworkManager.shared.addToCart(
                 product: product,
                 size: size,
                 color: color,
