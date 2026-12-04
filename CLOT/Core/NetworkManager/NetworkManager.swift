@@ -10,7 +10,7 @@ import Foundation
 final class NetworkManager {
     static let shared = NetworkManager()
     
-    private let baseURL = "https://1543-105-113-83-24.ngrok-free.app/api"
+    private let baseURL = "http://localhost:8000/api"
     private let decoder = JSONDecoder()
     private let encoder = JSONEncoder()
     

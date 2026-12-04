@@ -17,7 +17,7 @@ struct Product: Codable, Identifiable {
     let description: String?
     let price: Double
     let status: String
-    let isLiked: Bool
+//    let isLiked: Bool
 }
 
 struct ProductsResponse: Codable{
@@ -38,7 +38,7 @@ extension Product {
         description: nil,
         price: 0,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     )
 }
 
@@ -58,7 +58,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 100,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     Product(
@@ -70,7 +70,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 159.97,
         status: "topSelling",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     Product(
@@ -82,7 +82,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 110,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     Product(
@@ -94,7 +94,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 128.97,
         status: "topSelling",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     Product(
@@ -106,7 +106,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 52.97,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     Product(
@@ -118,7 +118,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 54.00,
         status: "topSelling",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     //    shorts
@@ -131,7 +131,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 60,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     Product(
@@ -143,7 +143,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 34,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     //    accessories
@@ -156,7 +156,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 60,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     //    shoes
@@ -169,7 +169,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 60,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     ),
     
     //   bags
@@ -182,7 +182,7 @@ let allProducts: [Product] = [
         description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.",
         price: 60,
         status: "newIn",
-        isLiked: false,
+//        isLiked: false,
     )
 ]
 

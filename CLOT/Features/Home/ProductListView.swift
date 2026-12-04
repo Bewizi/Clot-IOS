@@ -50,5 +50,5 @@ struct ProductListView: View {
 }
 
 #Preview {
-    ProductListView(products: [Product(id: "preview-1", name: "Fleece Skate Hoodie", category: "Hoodies", image: "HarringtonJacket", gender: "male", description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.", price: 110, status: "newIn",isLiked: false,)])
+    ProductListView(products: [Product(id: "preview-1", name: "Fleece Skate Hoodie", category: "Hoodies", image: "HarringtonJacket", gender: "male", description: "Built for life and made to last, this full-zip corduroy jacket is part of our Nike Life collection. The spacious fit gives you plenty of room to layer underneath, while the soft corduroy keeps it casual and timeless.", price: 110, status: "newIn",/*isLiked: false,*/)])
 }

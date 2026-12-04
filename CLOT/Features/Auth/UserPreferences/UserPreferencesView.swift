@@ -102,7 +102,7 @@ struct UserPreferencesView: View {
         .background(.whiteSmoke50)
         .safeAreaInset(edge: .bottom) {}
         .navigationDestination(isPresented: $viewModel.saveSucceeded) {
-            HomeScreen(selectedGender: $selectedGender)
+            NavigationBar()
                 .navigationBarBackButtonHidden()
         }
         .alert(
